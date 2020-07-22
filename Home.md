@@ -23,5 +23,7 @@ Components of the starter project
 - App Insights for logging and telemetry
 - GitHub repos & Actions for DevOps
 
+![Architecture Overview](https://github.com/azure-modern-apps/azure-modern-web/blob/master/docs/assets/architecture-overview.jpg)
+
 Design Goals
 - Keep it as simple as possible to demonstrate the goals of the project articulated above 
