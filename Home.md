@@ -17,7 +17,7 @@ Components of the starter project
   Suggested end-point: [Consumer Data Standards - Get Products API](https://consumerdatastandardsaustralia.github.io/standards/#get-products) 
   Note: full endpoint does not need to be implemented, simply enough to indicate a similar response.
 - Azure Functions + CosmosDB to provide multi-region read API calls (no write required for demonstration)
-  Suggested end-point: [Consumer Data Standards - Get Products API](https://consumerdatastandardsaustralia.github.io/standards/#get-status)
+  Suggested end-point: [Consumer Data Standards - Get Status API](https://consumerdatastandardsaustralia.github.io/standards/#get-status)
   Note: full endpoint does not need to be implemented, simply enough to indicate a similar response.
 - KeyVault for secrets
 - App Insights for logging and telemetry
